@@ -1,4 +1,4 @@
-# Ex03 Time Table
+# Ex0-4 Time Table
 ## Date:
 
 ## AIM
